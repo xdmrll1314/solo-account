@@ -1,22 +1,36 @@
-# OS
-.DS_Store
-
-# Node / Frontend
+# Dependencies
 node_modules/
+.pnp
+.pnp.js
+
+# Testing
+coverage/
+
+# Next.js
 .next/
 out/
 build/
+dist/
+
+# Production
+/build/
+
+# Misc
+.DS_Store
+*.pem
+
+# Debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Local Env Files
+.env
 .env.local
+.env.development.local
+.env.test.local
+.env.production.local
 
-# Go / Backend
-backend/main
+# Backend
 backend/data.json
-*.exe
-*.exe~
-*.dll
-*.so
-*.dylib
-
-# Editor
-.vscode/
-.idea/
+backend/solo-account-backend
