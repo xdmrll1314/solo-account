@@ -1,0 +1,22 @@
+# OS
+.DS_Store
+
+# Node / Frontend
+node_modules/
+.next/
+out/
+build/
+.env.local
+
+# Go / Backend
+backend/main
+backend/data.json
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Editor
+.vscode/
+.idea/
